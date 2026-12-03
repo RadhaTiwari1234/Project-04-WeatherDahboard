@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Weather Dashboard</h1>
+            <p>Check live weather of any city</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Enter city name">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <section class="weather-card">
+            <h2 id="cityName">City Name</h2>
+            <p id="date">--</p>
+
+            <div class="current-weather">
+                <span id="weatherIcon">🌤️</span>
+                <h1 id="temperature">--°C</h1>
+            </div>
+
+            <h3 id="condition">Weather condition</h3>
+
+            <div class="details">
+                <div>
+                    <p>Feels Like</p>
+                    <h3 id="feelsLike">--°C</h3>
+                </div>
+                <div>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+                <div>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast-section">
+            <h2>5-Day Forecast</h2>
+            <div id="forecast" class="forecast"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
